@@ -42,8 +42,7 @@ A test case consists of:
 
 Thus a test case could look something like:
 
-=== test.meta
-
+.test.meta
 [source,xml]
 ----
 <test name="simpleEchoTest" since="2.0.1">
@@ -51,17 +50,14 @@ Thus a test case could look something like:
 </test>
 ----
 
-=== 1.js
-
+.1.js
 [source,java]
 ----
 r = portFoo.echo("Hello");
 assertEquals("Hello",r);
 ----
 
-=== EchoService.java
-
-
+.EchoService.java
 [source,java]
 ----
 package simpleEchoTest;
